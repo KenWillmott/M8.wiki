@@ -34,4 +34,4 @@ CPU data signals D0-D7
 * MRDY - 6809 wait state control
 # Bus Selection
 * IO - peripheral range select - controller output to enable devices in it's peripheral decode range
-* DIS - input to controller, low level signal from a peripheral board will disable any on board bus devices on the controller (active output not open drain, so only one peripheral can use it)
+* DIS - input to controller, low level signal from a peripheral board will disable any on board bus devices on the controller (active output not open drain, so only one peripheral can use it). A controller has a resistive pull up to keep it high if nothing is connected.

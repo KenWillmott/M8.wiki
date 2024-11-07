@@ -32,5 +32,6 @@ CPU data signals D0-D7
 * HALT - 6809 CPU halt
 * BREQ - 6809 DMA request
 * MRDY - 6809 wait state control
+# Bus Selection
 * IO - peripheral range select - controller output to enable devices in it's peripheral decode range
 * DIS - input to controller, low level signal from a peripheral board will disable any on board bus devices on the controller (active output not open drain, so only one peripheral can use it)
